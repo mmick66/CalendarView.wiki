@@ -8,6 +8,8 @@ myStyle.cellBorderWidth = 2.0
 self.calendarView.style = myStyle
 ```
 
+The calendar also comes with a global default style that is publicly accessed via `CalendarView.Style.Default`. This style will apply to all calendars that have no explicit style set.
+
 ### Cell Shape
 
 You can fully customize the roundness of day cells by setting the `cellShape` property to a `CalendarView.Style.CellShapeOptions` value:
